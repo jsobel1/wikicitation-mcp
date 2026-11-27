@@ -7,6 +7,11 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Removed
+- `paper/`: the JOSS paper draft (`paper.md`, `paper.bib`, `build_pdf.sh`,
+  `fig_ecosystem.png`) and the `draft-pdf.yml` workflow that built it. The
+  scripts and data of the IPC worked example remain in `paper/`.
+
 ### Changed
 - `paper/`: the JOSS paper now uses an infection prevention and control (IPC)
   worked example (99 articles, 10 dated snapshots 2010–2026, six language

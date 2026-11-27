@@ -307,7 +307,7 @@ for date ranges older than that will return empty results.
 
 ## Citing
 
-If you use `wikicitation-mcp` in research, please cite it using [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button) or the paper in [`paper/`](paper/paper.md).
+If you use `wikicitation-mcp` in research, please cite it using [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button). The scripts and data of the infection prevention and control worked example are in [`paper/`](paper/).
 
 ## Related projects
 

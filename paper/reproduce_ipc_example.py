@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Reproduce the infection prevention and control (IPC) example of the JOSS paper.
+"""Reproduce the infection prevention and control (IPC) worked example.
 
 All data are obtained by calling the tools of the installed wikicitation-mcp
 server over stdio, exactly as an AI assistant (MCP client) would:
