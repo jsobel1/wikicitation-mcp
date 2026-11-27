@@ -9,7 +9,8 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Removed
 - `paper/`: the JOSS paper draft (`paper.md`, `paper.bib`, `build_pdf.sh`,
-  `fig_ecosystem.png`) and the `draft-pdf.yml` workflow that built it. The
+  `fig_ecosystem.png`), the earlier draft `cdss_example/paper_cdss_draft.md`,
+  and the `draft-pdf.yml` workflow that built the PDF. The
   scripts and data of the IPC worked example remain in `paper/`.
 
 ### Changed
